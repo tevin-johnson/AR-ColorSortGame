@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>AR Color Sort - Web Version</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- MediaPipe Hands -->
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js" crossorigin="anonymous"></script>
+
+    <script async src="https://unpkg.com/es-module-shims@1.6.3/dist/es-module-shims.js"></script>
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://unpkg.com/three@v0.158.0/build/three.module.js",
+            "three/addons/": "https://unpkg.com/three@v0.158.0/examples/jsm/"
+        }
+    }
+    </script>
+</head>
+
+<body>
+    <div id="container"></div>
+    <canvas id="hand-overlay"></canvas>
+
+    <!-- UI Overlay -->
+    <div id="ui-overlay">
+        <!-- Main Menu -->
+        <div id="main-menu" class="screen">
+            <h1>AR COLOR SORT</h1>
+            <p>Sort colored balls in your real-world space!</p>
+            <button id="start-ar-btn" class="btn primary">ENTER AR</button>
+        </div>
+
+        <!-- AR Instructions -->
+        <div id="ar-instructions" class="screen">
+            <div class="message">
+                <p>Move your phone to scan the floor or table</p>
+                <div class="loader"></div>
+            </div>
+            <button id="place-btn" class="btn primary hidden">PLACE CONTAINERS</button>
+        </div>
+
+        <!-- In-Game HUD -->
+        <div id="game-hud" class="screen">
+            <div class="stats">
+                <div class="stat-item">Level: <span id="level-display">1</span></div>
+                <div class="stat-item">Moves: <span id="moves-display">0</span></div>
+            </div>
+            <div class="controls">
+                <button id="undo-btn" class="btn circular" title="Undo">↩</button>
+                <button id="restart-btn" class="btn circular" title="Restart">↻</button>
+                <button id="hint-btn" class="btn circular" title="Hint">💡</button>
+            </div>
+        </div>
+
+        <!-- Victory Screen -->
+        <div id="victory-screen" class="screen">
+            <h2>LEVEL COMPLETE!</h2>
+            <div class="stars">⭐⭐⭐</div>
+            <div class="final-stats">
+                <p>Moves: <span id="final-moves">12</span></p>
+                <p>Time: <span id="final-time">0:45</span></p>
+            </div>
+            <button id="next-level-btn" class="btn primary">NEXT LEVEL</button>
+        </div>
+    </div>
+
+    <!-- Hand Tracking Canvas (Hidden) -->
+    <video id="webcam" hidden playsinline></video>
+
+    <!-- App Entry Point -->
+    <script type="module" src="src/main.js"></script>
+</body>
+
+</html>

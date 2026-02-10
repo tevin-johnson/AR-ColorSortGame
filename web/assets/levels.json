@@ -1,0 +1,105 @@
+[
+  {
+    "level": 1,
+    "containers": [
+      {
+        "capacity": 4,
+        "balls": [
+          "#ff4444",
+          "#ff4444",
+          "#44ff44",
+          "#44ff44"
+        ]
+      },
+      {
+        "capacity": 4,
+        "balls": [
+          "#44ff44",
+          "#44ff44",
+          "#ff4444",
+          "#ff4444"
+        ]
+      },
+      {
+        "capacity": 4,
+        "balls": []
+      }
+    ]
+  },
+  {
+    "level": 2,
+    "containers": [
+      {
+        "capacity": 4,
+        "balls": [
+          "#ff4444",
+          "#44ff44",
+          "#4444ff",
+          "#ff4444"
+        ]
+      },
+      {
+        "capacity": 4,
+        "balls": [
+          "#44ff44",
+          "#4444ff",
+          "#ff4444",
+          "#44ff44"
+        ]
+      },
+      {
+        "capacity": 4,
+        "balls": [
+          "#4444ff",
+          "#ff4444",
+          "#44ff44",
+          "#4444ff"
+        ]
+      },
+      {
+        "capacity": 4,
+        "balls": []
+      },
+      {
+        "capacity": 4,
+        "balls": []
+      }
+    ]
+  },
+  {
+    "level": 3,
+    "containers": [
+      {
+        "capacity": 4,
+        "balls": [
+          "#ff4444",
+          "#ffff44",
+          "#ff4444",
+          "#44ff44"
+        ]
+      },
+      {
+        "capacity": 4,
+        "balls": [
+          "#44ff44",
+          "#ff4444",
+          "#ffff44",
+          "#ffff44"
+        ]
+      },
+      {
+        "capacity": 4,
+        "balls": [
+          "#ffff44",
+          "#44ff44",
+          "#44ff44",
+          "#ff4444"
+        ]
+      },
+      {
+        "capacity": 4,
+        "balls": []
+      }
+    ]
+  }
+]

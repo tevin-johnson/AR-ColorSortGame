@@ -1,0 +1,50 @@
+###################
+# Unity / Heavy Files
+###################
+/My project/
+/[Aa]ssets/
+/[Pp]rojectSettings/
+/[Pp]ackages/
+/[Uu]serSettings/
+/[Ll]ibrary/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Vv]isualStudio/
+/*.csproj
+/*.unityproj
+/*.sln
+/*.suo
+/*.tmp
+/*.user
+/*.userprefs
+/*.pidb
+/*.booproj
+/*.svd
+/*.pdb
+/*.mdb
+/*.opendb
+/*.VC.db
+/[Ll]og/
+/[Mm]emoryCaptures/
+/[Tt]emp/
+
+# Unity3D generated file on crash reports
+sysinfo.txt
+
+# Keep Web
+!/web/
+!/docs/
+!/README.md
+!/RUN_GUIDE.md
+!.gitignore
+
+# Web Dependencies
+/web/node_modules/
+/web/.cache/
+/web/.parcel-cache/
+/web/dist/
+
+# OS
+.DS_Store
+thumbs.db
