@@ -248,7 +248,7 @@ This project is for educational/portfolio purposes.
 
 ## 👥 Credits
 
-**Design & Development**: AR Color Sort Team  
+**Design & Development**: Tevin 
 **Inspired by**: Water Color Sort puzzle mechanics  
 **Hand Tracking**: MediaPipe (Google)  
 **AR Framework**: Unity AR Foundation
